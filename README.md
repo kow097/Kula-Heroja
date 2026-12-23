@@ -94,16 +94,6 @@ Noć pada. Kiša gasi baklje, ali ne i odlučnost. Grad živi po tvom satu: kad 
 
 ## Zapisi iz kovačnice
 
-Za one koje zanima kako je iskovana:
-
-- Čisti **JavaScript i WebGL2**, bez pogona za igre i bez vanjskih biblioteka.
-- Nijedan 3D model ni tekstura nisu učitani izvana. Tijela, oklope, ciglu, travu i pergament **kuje kod** pri pokretanju.
-- Cijela igra stane u jedan `index.html`. Ostale datoteke služe za instalaciju i igranje bez interneta.
-- Napredak se čuva u tvom pregledniku. Tko obriše njegove podatke, briše i svoje kraljevstvo.
-
-**Kad mijenjaš igru:** u `sw.js` povećaj oznaku `kula-heroja-v1` na `v2`, pa dalje redom. Tako svaki branitelj dobije novu verziju.
-
-**Podizanje na GitHub Pages:** stavi sve datoteke u korijen repozitorija, zatim **Settings → Pages → Deploy from a branch → main → / (root)**.
 
 ---
 
