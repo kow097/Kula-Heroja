@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Kula Heroja",
+  "short_name": "Kula Heroja",
+  "description": "Izgradi kraljevstvo, okupi heroje i zatvori portal. Srednjovjekovna obrana zida.",
+  "lang": "hr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#1a0d06",
+  "theme_color": "#1a0d06",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "slika-2.jpg", "sizes": "800x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Obrana zida" },
+    { "src": "slika-3.jpg", "sizes": "800x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Tvoj grad" },
+    { "src": "slika-4.jpg", "sizes": "800x1600", "type": "image/jpeg", "form_factor": "narrow", "label": "Karta kampanje" }
+  ]
+}
