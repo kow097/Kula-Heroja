@@ -92,10 +92,6 @@ Noć pada. Kiša gasi baklje, ali ne i odlučnost. Grad živi po tvom satu: kad 
 
 ---
 
-## Zapisi iz kovačnice
-
-
----
 
 ## Zahvale
 
